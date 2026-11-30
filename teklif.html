@@ -84,10 +84,10 @@
       box-shadow: var(--shadow-card-hover);
     }
 
-    .pricing-card.featured {
-      border: 2px solid var(--primary-accent);
+    .pricing-card.growth-card {
+      border: 1.5px solid #38BDF8;
       background: linear-gradient(180deg, #FFFFFF 0%, #F0F9FF 100%);
-      box-shadow: 0 14px 34px rgba(2, 132, 199, 0.14);
+      box-shadow: 0 10px 28px rgba(2, 132, 199, 0.1);
     }
 
     .pricing-card.premium {
@@ -116,7 +116,7 @@
       color: #475569;
     }
 
-    .pricing-card.featured .plan-tier {
+    .pricing-card.growth-card .plan-tier {
       background: var(--primary-accent);
       color: #FFF;
     }
@@ -127,17 +127,8 @@
       border: 1px solid rgba(244, 63, 94, 0.35);
     }
 
-    .plan-rec-badge {
-      font-size: 0.7rem;
-      font-weight: 800;
-      color: var(--primary-accent);
-      background: var(--primary-soft);
-      padding: 0.25rem 0.65rem;
-      border-radius: 20px;
-    }
-
     .plan-title {
-      font-size: 1.32rem;
+      font-size: 1.28rem;
       font-weight: 800;
       letter-spacing: -0.02em;
       margin-bottom: 0.35rem;
@@ -173,7 +164,7 @@
     }
 
     .price-value {
-      font-size: 2.15rem;
+      font-size: 2.2rem;
       font-weight: 800;
       letter-spacing: -0.03em;
       line-height: 1.1;
@@ -200,7 +191,7 @@
       border-radius: var(--radius-sm);
     }
 
-    .pricing-card.featured .price-note {
+    .pricing-card.growth-card .price-note {
       background: rgba(255, 255, 255, 0.85);
       border-color: #BAE6FD;
       color: #0369A1;
@@ -230,7 +221,7 @@
       display: flex;
       flex-direction: column;
       gap: 0.75rem;
-      font-size: 0.86rem;
+      font-size: 0.85rem;
       flex: 1;
     }
 
@@ -308,13 +299,13 @@
     .compare-table {
       width: 100%;
       border-collapse: collapse;
-      min-width: 640px;
-      font-size: 0.88rem;
+      min-width: 660px;
+      font-size: 0.87rem;
     }
 
     .compare-table th,
     .compare-table td {
-      padding: 1rem 1.2rem;
+      padding: 0.95rem 1.15rem;
       text-align: center;
       border-bottom: 1px solid var(--border);
     }
@@ -329,13 +320,13 @@
     .compare-table thead th {
       background: #F8FAFC;
       font-weight: 800;
-      font-size: 0.85rem;
+      font-size: 0.84rem;
       color: var(--text-main);
       padding-top: 1.15rem;
       padding-bottom: 1.15rem;
     }
 
-    .compare-table thead th.col-featured {
+    .compare-table thead th.col-growth {
       background: #E0F2FE;
       color: #0369A1;
     }
@@ -353,8 +344,8 @@
       background: #F8FAFC;
     }
 
-    .compare-table td.col-featured {
-      background: rgba(224, 242, 254, 0.25);
+    .compare-table td.col-growth {
+      background: rgba(224, 242, 254, 0.22);
     }
 
     .check-yes {
@@ -378,19 +369,25 @@
     .table-highlight-text {
       font-weight: 700;
       color: var(--primary-accent);
-      font-size: 0.84rem;
+      font-size: 0.82rem;
+    }
+
+    .table-muted-text {
+      font-weight: 600;
+      color: #475569;
+      font-size: 0.82rem;
     }
 
     .compare-table tfoot td {
       background: #F8FAFC;
       font-weight: 800;
-      font-size: 1rem;
+      font-size: 1.02rem;
       color: var(--text-main);
       border-top: 2px solid var(--border);
       border-bottom: none;
     }
 
-    .compare-table tfoot td.col-featured {
+    .compare-table tfoot td.col-growth {
       background: #E0F2FE;
       color: #0369A1;
     }
@@ -486,13 +483,13 @@
         <span class="gradient-text">3 Kademeli Hizmet Yapısı</span>
       </h1>
       <p class="subtitle">
-        Mevcut sosyal medya ve reklam operasyonunuzla tam uyum içinde çalışan; teknik altyapı, arama görünürlüğü, büyüme danışmanlığı ve yapay zeka kreatif üretimini tek merkezden sunan esnek paketler.
+        Mevcut sosyal medya ve reklam operasyonunuzla tam uyum içinde çalışan; teknik altyapı, geleneksel &amp; yapay zeka SEO, reklam analizi/optimizasyonu, marka algısı ve AI kreatif üretimini tek merkezden sunan esnek paketler.
       </p>
 
       <div class="context-strip">
         <span class="context-strip-icon">💡</span>
         <span>
-          <strong>Çalışma Modeli:</strong> Sosyal medya yönetimi ve reklam yayını mevcut ekibinizde kalır. Biz teknolojiyi, görünürlüğü, stratejik danışmanlığı ve kreatif üretimi üstlenerek ekibinizin performansını katlıyoruz.
+          <strong>Çalışma Modeli:</strong> Sosyal medya yönetimi ve reklam yayını mevcut ekibinizde kalır. Biz teknolojiyi, arama görünürlüğünü, stratejik analizi/optimizasyonu ve kreatif üretimi üstlenerek ekibinizin performansını büyütüyoruz.
         </span>
       </div>
     </section>
@@ -502,7 +499,7 @@
       <div class="section-head">
         <span class="section-tag">Hizmet Paketleri</span>
         <h2>Lu Gelato İçin 3 Farklı Partnerlik Seçeneği</h2>
-        <p class="section-sub">Temel teknik altyapıdan, tam kapsamlı App 2.0 ve AI prodüksiyon ortaklığına kadar büyüyen yapı:</p>
+        <p class="section-sub">Temel teknik altyapıdan, uçtan uca marka algısı, sadakat yönetimi ve App 2.0 ortaklığına kadar büyüyen yapı:</p>
       </div>
 
       <div class="pricing-grid">
@@ -513,15 +510,15 @@
             <span class="plan-tier">Paket 01 • Core</span>
           </div>
           <h3 class="plan-title">Dijital Altyapı &amp; Temel Yönetim</h3>
-          <p class="plan-tagline">Uygulamamız ve web sitemiz sıfır sorunla, güvenli ve her zaman güncel kalsın.</p>
+          <p class="plan-tagline">Uygulamamız ve web sitemiz sıfır sorunla, güvenli, aramalarda indekslenmiş ve güncel kalsın.</p>
 
           <div class="price-block">
             <div class="price-amount">
-              <span class="price-value">20.000 TL</span>
+              <span class="price-value">$500</span>
               <span class="price-period">/ ay</span>
             </div>
             <div class="price-note">
-              6 ay taahhütte yeni web sitesi kurulumu dahildir. Taahhütsüz çalışmada tek seferlik kurulum bedeli <strong>+30.000 TL</strong>’dir.
+              6 ay taahhütte yeni web sitesi kurulumu dahildir. Taahhütsüz çalışmada tek seferlik kurulum bedeli <strong>+$750</strong>’dır.
             </div>
           </div>
 
@@ -530,6 +527,7 @@
             <li><strong>Mobil Uygulama Yönetimi:</strong> Mevcut iOS &amp; Android uygulamanın düzenli bakımı, mağaza uyumluluk güncellemeleri ve performans takibi.</li>
             <li><strong>Güvenlik &amp; Kriz Müdahalesi:</strong> Düzenli güvenlik güncellemeleri, yedekleme ve acil durumlarda öncelikli teknik destek.</li>
             <li><strong>Web Sitesi Kurulumu &amp; Yönetimi:</strong> Lu Gelato’ya özel hızlı, modern web vitrininin kurulumu (şube yönlendirme + app indirme bağlantılı) ve aylık içerik/menü yönetimi.</li>
+            <li><strong>Basit SEO (Temel Kurulum):</strong> Site içi temel teknik SEO, başlık/meta etiket yapısı ve Google indeksleme ayarları.</li>
           </ul>
 
           <div class="plan-footer-chip">
@@ -538,39 +536,37 @@
           </div>
         </article>
 
-        <!-- PAKET 2: GROWTH (ÖNERİLEN) -->
-        <article class="pricing-card featured">
+        <!-- PAKET 2: GROWTH -->
+        <article class="pricing-card growth-card">
           <div class="plan-top-row">
             <span class="plan-tier">Paket 02 • Growth</span>
-            <span class="plan-rec-badge">⭐ Önerilen</span>
           </div>
-          <h3 class="plan-title">Altyapı + SEO, Danışmanlık &amp; Kreatif</h3>
-          <p class="plan-tagline">Aramalarda öne çıkalım, reklam ekibimizi strateji ve AI kreatiflerle güçlendirelim.</p>
+          <h3 class="plan-title">Altyapı + AI SEO, Analiz &amp; Kreatif</h3>
+          <p class="plan-tagline">Google ve yapay zeka aramalarında öne çıkalım, sosyal medya reklamlarını analiz edip ekibi kreatiflerle besleyelim.</p>
 
           <div class="price-block">
             <div class="price-amount">
-              <span class="price-value">40.000 TL</span>
+              <span class="price-value">$750</span>
               <span class="price-period">/ ay</span>
             </div>
             <div class="price-note">
-              Teknik altyapı, arama görünürlüğü, büyüme danışmanlığı ve aylık kreatif üretimi tek pakette birleştirir.
+              Teknik altyapı, geleneksel + yapay zeka SEO, sosyal medya reklam analizi ve aylık 8 AI kreatif üretimini kapsar.
             </div>
           </div>
 
           <div class="plan-includes-label">Core Paketine Ek Olarak</div>
           <ul class="plan-features">
-            <li><strong>Web SEO (Teknik &amp; Yerel):</strong> Bölgesel ve marka aramalarında üst sıralara çıkma, hız ve teknik SEO optimizasyonu.</li>
-            <li><strong>Google Haritalar (GBP) Yönetimi:</strong> Şube profillerinin optimizasyonu, görsel/menü güncelliği ve yorum/itibar yönetimi kurgusu.</li>
-            <li><strong>App Store &amp; Google Play ASO:</strong> Organik uygulama indirmelerini artıran mağaza anahtar kelime ve vitrin optimizasyonu.</li>
-            <li><strong>Reklam &amp; Büyüme Danışmanlığı:</strong> Mevcut sosyal medya/reklam ekibine aylık strateji toplantısı, bölgesel hedefleme, bütçe/kreatif yönlendirmesi ve performans denetimi.</li>
-            <li><strong>Sadakat &amp; Otomatik CRM:</strong> Uygulama içi puan/hediye senaryoları ve otomatik push bildirimleri (<em>“14 gündür uğramayana özledik”</em> vb.).</li>
-            <li><strong>Aylık 8 Adet AI Kreatif Üretimi:</strong> Mevcut ekibin reklamlarda, sosyal medyada veya web/app’te kullanması için ayda <strong>8 adet video ve görsel üretimi</strong>.</li>
-            <li><strong>Aylık Görünürlük Raporu:</strong> Web trafiği, harita etkileşimi ve organik indirme raporu.</li>
+            <li><strong>Gelişmiş SEO &amp; Yapay Zeka SEO (GEO):</strong> Bölgesel ve marka SEO’sunun yanında ChatGPT, Perplexity ve Google AI aramalarında Lu Gelato’nun öne çıkması için yapılandırılmış içerik optimizasyonu.</li>
+            <li><strong>Google Haritalar (GBP) &amp; App Store ASO:</strong> Şube profillerinin optimizasyonu, yorum/itibar kurgusu ve mağaza organik indirme optimizasyonu.</li>
+            <li><strong>Sosyal Medya Reklam Analizi:</strong> Mevcut ekibin sosyal medyada çıktığı reklamların aylık performans analizi, hedefleme &amp; kreatif değerlendirmesi ve büyüme danışmanlığı.</li>
+            <li><strong>Temel Push &amp; CRM Kurgusu:</strong> Uygulama içi standart duyuru ve temel otomatik push bildirim akışları.</li>
+            <li><strong>Aylık 8 Adet AI Kreatif Üretimi:</strong> Mevcut ekibin reklamlarda, sosyal medyada veya web/app’te kullanması için ayda <strong>8 adet AI video ve görsel üretimi</strong>.</li>
+            <li><strong>Aylık Görünürlük &amp; Analiz Raporu:</strong> Web trafiği, harita etkileşimi, organik indirme ve reklam analizi raporu.</li>
           </ul>
 
           <div class="plan-footer-chip">
-            <span>Odak: Görünürlük &amp; Danışmanlık</span>
-            <span>🚀 En Dengeli Seçim</span>
+            <span>Odak: Görünürlük &amp; Analiz</span>
+            <span>📊 Stratejik Büyüme</span>
           </div>
         </article>
 
@@ -580,22 +576,25 @@
             <span class="plan-tier">Paket 03 • Ecosystem 360°</span>
           </div>
           <h3 class="plan-title">Tam Dijital Partnerlik &amp; App 2.0</h3>
-          <p class="plan-tagline">Uygulamayı yaşayan bir deneyime dönüştürelim, yüksek hacimli AI üretimle markayı büyütelim.</p>
+          <p class="plan-tagline">A’dan Z’ye marka algısı, reklam optimizasyonu, uçtan uca sadakat yönetimi ve yaşayan uygulama ekosistemi.</p>
 
           <div class="price-block">
             <div class="price-amount">
-              <span class="price-value">90.000 TL</span>
+              <span class="price-value">$1.000</span>
               <span class="price-period">/ ay</span>
             </div>
             <div class="price-note">
-              Minimum 6 ay partnerlik modeli ile tüm App 2.0 fazları ve yüksek hacimli AI Creative Lab dahildir.
+              <strong>Minimum 6 ay partnerlik</strong> modeli ile tüm App 2.0 fazları, aktif reklam optimizasyonu ve yüksek hacimli AI üretim dahildir.
             </div>
           </div>
 
           <div class="plan-includes-label">Growth Paketine Ek Olarak</div>
           <ul class="plan-features">
+            <li><strong>Çıkılan Reklamların Aktif Optimizasyonu:</strong> Sosyal medyada ve dijitalde çıkılan reklamların hedef kitle, bütçe dağılımı, kreatif rotasyonu ve dönüşüm açısından doğrudan optimize edilmesi.</li>
+            <li><strong>A’dan Z’ye Marka Algısı Yönetimi:</strong> Web, uygulama, Google Haritalar, reklam kreatifleri ve kullanıcı iletişiminin tamamında tutarlı <em>premium artisanal gelato</em> algısının yönetimi; mevcut sosyal medya ekibine görsel dil &amp; tonlama rehberliği.</li>
+            <li><strong>Uçtan Uca Sadakat (Loyalty) Yönetimi:</strong> Müşteri segmentasyonu (ilk kez gelen / müdavim / 14+ gündür gelmeyen), puan-ödül ekonomisi tasarımı, kişiselleştirilmiş geri kazanım otomasyonları ve aylık müdavim kampanyaları.</li>
             <li>
-              <strong>Lu App 2.0 Ürün Geliştirme (Fazlı):</strong> Uygulamayı barkod olmaktan çıkarıp günlük alışkanlığa dönüştüren modüllerin canlıya alınması:
+              <strong>Lu App 2.0 Ürün Geliştirme (Fazlı):</strong> Uygulamayı barkod olmaktan çıkarıp günlük alışkanlığa dönüştüren modüllerin sırayla canlıya alınması:
               <div class="sub-modules">
                 <span>📖 Lu Mag</span>
                 <span>🛂 Gelato Pasaportu</span>
@@ -604,11 +603,11 @@
               </div>
             </li>
             <li><strong>Aylık 15 Adet AI Prodüksiyon:</strong> Mevcut sosyal medya ve reklam ekibini sürekli besleyen ayda <strong>15 adet sinematik AI video ve görsel üretimi</strong> + sezonluk menü/kampanya tasarımları.</li>
-            <li><strong>Aylık Strateji &amp; Performans Raporu:</strong> Ayda bir kapsamlı büyüme, ürün ve dijital görünürlük raporu ile yönetim + mevcut ekip değerlendirme toplantısı.</li>
+            <li><strong>Aylık Strateji &amp; Performans Raporu:</strong> Ayda 1 kapsamlı büyüme, marka algısı, ürün ve reklam optimizasyon raporu.</li>
           </ul>
 
           <div class="plan-footer-chip">
-            <span>Odak: Tam Ekosistem &amp; Ürün</span>
+            <span>Odak: Tam Ekosistem &amp; Marka</span>
             <span>👑 360° Partnerlik</span>
           </div>
         </article>
@@ -629,7 +628,7 @@
             <tr>
               <th>Hizmet / Kapsam</th>
               <th>01. CORE</th>
-              <th class="col-featured">02. GROWTH ⭐</th>
+              <th class="col-growth">02. GROWTH</th>
               <th class="col-premium">03. ECOSYSTEM 360°</th>
             </tr>
           </thead>
@@ -637,58 +636,70 @@
             <tr>
               <td>Mobil App Yönetimi, Bakım &amp; Güvenlik Güncellemeleri</td>
               <td><span class="check-yes">✓</span></td>
-              <td class="col-featured"><span class="check-yes">✓</span></td>
+              <td class="col-growth"><span class="check-yes">✓</span></td>
               <td><span class="check-yes">✓</span></td>
             </tr>
             <tr>
               <td>Yeni Web Sitesi Kurulumu &amp; Sürekli Yönetimi</td>
               <td><span class="check-yes">✓</span></td>
-              <td class="col-featured"><span class="check-yes">✓</span></td>
+              <td class="col-growth"><span class="check-yes">✓</span></td>
               <td><span class="check-yes">✓</span></td>
             </tr>
             <tr>
-              <td>Web SEO + Google Haritalar (GBP) + App Store ASO</td>
+              <td>SEO Kapsamı</td>
+              <td><span class="table-muted-text">Basit SEO</span></td>
+              <td class="col-growth"><span class="table-highlight-text">Gelişmiş + AI SEO (GEO)</span></td>
+              <td><span class="table-highlight-text">Gelişmiş + AI SEO (GEO)</span></td>
+            </tr>
+            <tr>
+              <td>Google Haritalar (GBP) &amp; App Store ASO</td>
               <td><span class="check-no">—</span></td>
-              <td class="col-featured"><span class="check-yes">✓</span></td>
+              <td class="col-growth"><span class="check-yes">✓</span></td>
               <td><span class="check-yes">✓</span></td>
             </tr>
             <tr>
-              <td>Reklam &amp; Dijital Büyüme Danışmanlığı (Mevcut Ekibe)</td>
+              <td>Sosyal Medya Reklamları</td>
               <td><span class="check-no">—</span></td>
-              <td class="col-featured"><span class="check-yes">✓</span></td>
-              <td><span class="check-yes">✓</span></td>
+              <td class="col-growth"><span class="table-highlight-text">Reklam Analizi &amp; Danışmanlık</span></td>
+              <td><span class="table-highlight-text">Analiz + Aktif Optimizasyon</span></td>
             </tr>
             <tr>
-              <td>Sadakat &amp; Otomatik Push CRM Kurguları</td>
+              <td>Sadakat (Loyalty) &amp; CRM</td>
               <td><span class="check-no">—</span></td>
-              <td class="col-featured"><span class="check-yes">✓</span></td>
+              <td class="col-growth"><span class="table-muted-text">Temel Push &amp; CRM</span></td>
+              <td><span class="table-highlight-text">Uçtan Uca Sadakat Yönetimi</span></td>
+            </tr>
+            <tr>
+              <td>A’dan Z’ye Marka Algısı Yönetimi</td>
+              <td><span class="check-no">—</span></td>
+              <td class="col-growth"><span class="check-no">—</span></td>
               <td><span class="check-yes">✓</span></td>
             </tr>
             <tr>
               <td>AI Video &amp; Görsel Kreatif Üretimi</td>
               <td><span class="check-no">—</span></td>
-              <td class="col-featured"><span class="table-highlight-text">Ayda 8 Adet</span></td>
+              <td class="col-growth"><span class="table-highlight-text">Ayda 8 Adet</span></td>
               <td><span class="table-highlight-text">Ayda 15 Adet</span></td>
-            </tr>
-            <tr>
-              <td>Aylık Performans &amp; Büyüme Raporu</td>
-              <td><span class="check-no">—</span></td>
-              <td class="col-featured"><span class="table-highlight-text">Ayda 1 Rapor</span></td>
-              <td><span class="table-highlight-text">Ayda 1 Rapor</span></td>
             </tr>
             <tr>
               <td>Lu App 2.0 (Lu Mag, Pasaport, Lu Lab, Lu Kids)</td>
               <td><span class="check-no">—</span></td>
-              <td class="col-featured"><span class="check-no">—</span></td>
+              <td class="col-growth"><span class="check-no">—</span></td>
               <td><span class="check-yes">✓</span></td>
+            </tr>
+            <tr>
+              <td>Aylık Performans &amp; Strateji Raporu</td>
+              <td><span class="check-no">—</span></td>
+              <td class="col-growth"><span class="table-highlight-text">Ayda 1 Rapor</span></td>
+              <td><span class="table-highlight-text">Ayda 1 Rapor</span></td>
             </tr>
           </tbody>
           <tfoot>
             <tr>
               <td>Aylık Yatırım</td>
-              <td>20.000 TL</td>
-              <td class="col-featured">40.000 TL</td>
-              <td class="col-premium">90.000 TL</td>
+              <td>$500</td>
+              <td class="col-growth">$750</td>
+              <td class="col-premium">$1.000</td>
             </tr>
           </tfoot>
         </table>
@@ -699,17 +710,17 @@
         <div class="note-card">
           <span class="note-card-icon">🌐</span>
           <h4>Web Kurulum Koşulu (Core)</h4>
-          <p>Core paketinde 6 ay taahhüt ile yeni web sitesi kurulumu pakete dahil edilir. Taahhütsüz çalışma tercih edilirse tek seferlik +30.000 TL kurulum bedeli uygulanır.</p>
+          <p>Core paketinde 6 ay taahhüt ile yeni web sitesi kurulumu pakete dahil edilir. Taahhütsüz çalışma tercih edilirse tek seferlik +$750 kurulum bedeli uygulanır.</p>
         </div>
         <div class="note-card">
           <span class="note-card-icon">🎯</span>
           <h4>Mevcut Ekiple Tam Uyum</h4>
-          <p>Sosyal medya yönetimi ve reklam yayını mevcut ekibinizde kalır. Ürettiğimiz AI videolar, görseller ve stratejik brifler doğrudan ekibinizin kullanımına sunulur.</p>
+          <p>Sosyal medya yönetimi ve reklam yayını mevcut ekibinizde kalır. Analiz, optimizasyon, marka dili rehberliği ve AI kreatif üretimi doğrudan ekibinizi güçlendirir.</p>
         </div>
         <div class="note-card">
-          <span class="note-card-icon">📈</span>
-          <h4>Esnek Geçiş İmkânı</h4>
-          <p>Core veya Growth paketiyle başlayıp dilediğiniz ay bir üst pakete geçiş yapabilir, App 2.0 modüllerini yol haritanıza göre devreye alabilirsiniz.</p>
+          <span class="note-card-icon">🗓️</span>
+          <h4>Ecosystem 360° Partnerlik Süresi</h4>
+          <p>App 2.0 modüllerinin fazlı geliştirilmesi ve marka algısı / sadakat altyapısının oturması için Ecosystem 360° paketi minimum 6 ay partnerlik modeliyle yürütülür.</p>
         </div>
       </div>
     </section>
@@ -717,7 +728,7 @@
     <!-- CTA BANNER -->
     <section class="cta-banner">
       <h2>Lu Gelato İçin Doğru Paketi Birlikte Seçelim</h2>
-      <p>Mevcut yapınızı koruyarak teknoloji, görünürlük ve yapay zeka üretim gücünü markanıza entegre etmeye hazırız.</p>
+      <p>Mevcut yapınızı koruyarak teknoloji, görünürlük, marka algısı ve yapay zeka üretim gücünü markanıza entegre etmeye hazırız.</p>
       <div class="cta-badge">Lu Gelato x Dijital Büyüme Partnerliği</div>
     </section>
 
